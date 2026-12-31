@@ -1,0 +1,9 @@
+:root{--page:#fbf5e9;--card:#fffdf8;--ink:#2e2622;--soft:#73685d;--red:#a4372a;--edge:#e4d8c4}
+@media(prefers-color-scheme:dark){:root{--page:#191411;--card:#241d19;--ink:#efe5d6;--soft:#ad9f8f;--red:#e0745c;--edge:#3b302a}}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:1.12rem/1.65 "New York",ui-serif,Georgia,serif}
+main{max-width:40rem;margin:0 auto;padding:4rem 1.5rem 5rem}img{width:84px;height:84px;border-radius:19px}
+h1{font-size:2.4rem;line-height:1.15;margin:1.2rem 0 .4rem;text-wrap:balance}h2{font-size:1.3rem;margin:2.4rem 0 .4rem}
+p,ul{margin:.6rem 0}li{margin:.35rem 0}.soft{color:var(--soft)}a{color:var(--red);text-underline-offset:.18em}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:3px}
+.card{background:var(--card);border:1px solid var(--edge);border-radius:16px;padding:1.1rem 1.4rem;margin:1.6rem 0}
+nav{margin-top:3.5rem;padding-top:1.2rem;border-top:1px solid var(--edge);font-size:1rem}
